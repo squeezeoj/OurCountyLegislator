@@ -369,3 +369,25 @@
 @media(max-width:1000px){.budget-hero-grid{grid-template-columns:minmax(0,1fr) 270px;gap:30px}.budget-metrics{grid-template-columns:repeat(2,minmax(0,1fr))}.budget-initiative-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:740px){.budget-hero{padding:51px 0 62px}.budget-hero-grid,.budget-section-header,.budget-reserve-callout,.budget-perspective-grid{grid-template-columns:minmax(0,1fr);gap:25px}.budget-hero-spotlight{max-width:460px}.budget-hero h1{font-size:clamp(36px,9vw,52px)}.budget-hero p{font-size:15px}.budget-initiatives-section,.budget-spending-section,.budget-perspective{padding:62px 0}.budget-metrics{gap:10px}.budget-metric{padding:18px 14px}.budget-metric strong{font-size:clamp(27px,6vw,38px)}.budget-initiative-grid{gap:12px}.budget-initiative-grid article{padding:20px}.budget-source-grid{grid-template-columns:1fr}.budget-people-grid{gap:10px}.budget-people-grid>div{padding:17px}.budget-people-grid strong{font-size:29px}}
 @media(max-width:520px){.budget-initiative-grid,.budget-people-grid{grid-template-columns:1fr}.budget-table{min-width:0;font-size:13px}.budget-table:not(.budget-dept-table) th,.budget-table:not(.budget-dept-table) td{padding:13px 11px}.budget-table:not(.budget-dept-table) th:first-child{width:52%}.budget-dept-table{min-width:570px}.budget-source-banner{font-size:12px}.budget-hero-spotlight{box-shadow:7px 7px 0 #33516f}}
+
+
+/* 2027 budget — responsive donut charts */
+.budget-visuals-section{padding:72px 0 86px;background:#f3f6f9}
+.budget-visuals-section h2{font:normal clamp(30px,3.2vw,46px)/1.16 Georgia,serif;color:var(--navy);margin:12px 0 16px}
+.budget-charts-intro{max-width:850px;color:#4c6175;font-size:16px;line-height:1.75;margin:0 0 31px}
+.budget-chart-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;align-items:stretch}
+.budget-chart-card{background:#fff;border:1px solid #dce4ed;padding:29px;min-width:0;display:flex;flex-direction:column}
+.budget-chart-card-heading>span{color:var(--red);font-size:11px;font-weight:800;letter-spacing:1.2px}
+.budget-chart-card-heading h3{font:normal clamp(22px,2.3vw,29px)/1.19 Georgia,serif;color:var(--navy);margin:11px 0 8px}
+.budget-chart-card-heading p{font-size:12px;color:#65778a;line-height:1.5;margin:0}
+.budget-chart-canvas-wrap{height:260px;position:relative;margin:18px auto;width:100%;max-width:370px}
+.budget-chart-canvas-wrap canvas{width:100%!important;height:100%!important;display:block}
+.budget-chart-legend{display:grid;gap:0;margin-top:auto}
+.budget-chart-legend>div{display:grid;grid-template-columns:12px minmax(0,1fr) auto;gap:10px;align-items:center;border-bottom:1px solid #e9edf1;padding:10px 0;font-size:12px;line-height:1.45;color:#31485f}
+.budget-chart-legend strong{font-variant-numeric:tabular-nums;white-space:nowrap;color:var(--navy);font-weight:800}
+.budget-swatch{width:11px;height:11px;border-radius:2px;background:var(--swatch)}
+.budget-chart-footnote,.budget-chart-source{font-size:12px;line-height:1.65;color:#5b6c7b}
+.budget-chart-footnote{margin:16px 0 0}
+.budget-chart-source{margin:22px 0 0}
+@media(max-width:900px){.budget-chart-grid{grid-template-columns:1fr}.budget-chart-card{max-width:670px;width:100%;margin:0 auto}.budget-chart-canvas-wrap{height:280px}}
+@media(max-width:520px){.budget-visuals-section{padding:54px 0 62px}.budget-chart-card{padding:20px 17px}.budget-chart-canvas-wrap{height:240px;max-width:320px}.budget-chart-legend>div{font-size:11px;gap:8px}}
