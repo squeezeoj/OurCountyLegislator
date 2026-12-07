@@ -28,3 +28,19 @@ if (menuButton && navigation) {
 
 const yearElement = document.getElementById('current-year');
 if (yearElement) yearElement.textContent = String(new Date().getFullYear());
+
+
+// Contact page: copy email without launching an external mail app.
+document.querySelectorAll('[data-copy-email]').forEach((button) => {
+  button.addEventListener('click', async () => {
+    const address = button.getAttribute('data-copy-email');
+    const status = document.querySelector('.copy-email-status');
+    try {
+      if (!navigator.clipboard || !navigator.clipboard.writeText) throw new Error('Clipboard unavailable');
+      await navigator.clipboard.writeText(address);
+      if (status) status.textContent = 'Email address copied.';
+    } catch (error) {
+      if (status) status.textContent = 'Please select and copy the email address above.';
+    }
+  });
+});
