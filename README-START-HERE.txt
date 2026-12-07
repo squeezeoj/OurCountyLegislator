@@ -1,26 +1,17 @@
-OurCountyLegislator.com — proposed rules website preview
-December 7, 2026
+Our County Legislator — About page update (December 2026)
 
-CONTENTS
-  index.html                  updated homepage with Rules Proposal feature
-  rules-2027.html             new full explainer page
-  about.html                  preserved About page (version 2)
-  style.css                   combined existing styles + rules styles
-  script.js                   existing menu and current-year script
-  Broome_2027-2028_Rules_Full_Redline.pdf
-                              source working draft, Dec. 4, 2026
+INCLUDED: index.html, about.html, style.css, script.js, rules-2027.html,
+Broome_2027-2028_Rules_Full_Redline.pdf, and two photos inside images/.
 
-INSTALL
-1. Make a backup of your local site folder or commit your existing changes.
-2. Copy the files into your local OurCountyLegislator project folder.
-3. Open index.html and rules-2027.html locally to proofread.
-4. In VS Code Source Control: Stage > Commit > Sync Changes.
-5. Verify GitHub Actions / pages build and deployment succeeds.
-6. Preview at https://squeezeoj.github.io/OurCountyLegislator/
+To update your current VS Code site:
+1. Back up or commit the current files.
+2. Copy index.html, about.html, and style.css to the project root.
+3. Retain your existing script.js, rules-2027.html and PDF; those bundled copies are
+   provided for convenience, not because they need to change.
+4. Photos must be in ./images/ as named in the HTML.
+5. Preview both pages at desktop and narrow mobile widths, then commit and push.
 
-IMPORTANT
-- This package has NOT been automatically pushed to GitHub.
-- The rules document is a working draft; not adopted. Obtain legal review.
-- Replace or revise any claims before public release as needed.
-- The PDF was copied for completeness; link to it in rules-2027.html.
-- Do not switch GoDaddy domain or cancel Weebly during proofing.
+Content note: This is an updated, condensed synthesis of the uploaded old
+'Who I Am' and 'What I Stand For' pages and the previously approved biography.
+Historic career roles are described as past roles. Committee assignments from
+an older website have not been represented as current.

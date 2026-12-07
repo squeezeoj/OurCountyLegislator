@@ -262,3 +262,110 @@
 }
 .hero-photo .hero-image { object-position: center 52%; }
 .about-photo .about-image { object-position: center 37%; }
+
+
+/* About page — original biography and beliefs, enhanced for narrow screens */
+.bio-hero-grid, .bio-layout, .beliefs-grid { min-width:0; }
+.bio-hero-grid { grid-template-columns:minmax(0,1.13fr) minmax(0,.87fr); }
+.bio-hero-grid > *, .bio-layout > * {min-width:0}
+.bio-hero-photo {width:100%;max-width:100%;height:350px;overflow:hidden;isolation:isolate;box-shadow:12px 12px 0 #e0e7ec}
+.bio-portrait-image {position:absolute;inset:0;width:100%;height:100%;display:block;object-fit:cover;object-position:52% 35%;}
+.bio-community-photo {margin:0;background:#f5f7f8;overflow:hidden;border-radius:5px}
+.bio-community-photo img {display:block;width:100%;height:205px;object-fit:cover;object-position:center 65%}
+.bio-community-photo figcaption {padding:12px 15px;color:var(--muted);font-size:12px;line-height:1.5}
+.beliefs-section {background:#f4f7fa;border-top:1px solid var(--line)}
+.beliefs-intro {display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.85fr);gap:48px;align-items:end;margin-bottom:30px}
+.beliefs-intro h2 {font-size:clamp(32px,3.2vw,46px);color:var(--navy);margin:13px 0 0}
+.beliefs-intro p {color:#536477;line-height:1.8;font-size:15px;margin:0}
+.beliefs-grid {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.belief-card {background:#fff;border:1px solid #dce3ea;border-top:3px solid var(--red);padding:26px;min-width:0}
+.belief-index {font-size:11px;font-weight:800;letter-spacing:1.3px;color:var(--red)}
+.belief-card h3 {font:normal 24px/1.2 Georgia,serif;color:var(--navy);margin:13px 0}
+.belief-card p {font-size:14px;line-height:1.75;color:#536477;margin:0}
+.beliefs-footnote {font-size:12px;line-height:1.7;color:var(--muted);margin-top:25px}
+.beliefs-footnote a {color:var(--navy);font-weight:700;text-underline-offset:3px}
+@media(max-width:900px) {
+ .bio-hero-grid {grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:30px}
+ .beliefs-grid {grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:740px) {
+ .bio-hero-grid,.beliefs-intro {grid-template-columns:1fr}
+ .bio-hero-photo {height:300px}
+ .beliefs-intro {gap:14px}
+ .beliefs-grid {grid-template-columns:1fr}
+ .belief-card {padding:23px}
+ .bio-sidebar {position:static}
+}
+@media(max-width:480px) {
+ .bio-hero-photo {height:240px}
+ .bio-portrait-image {object-position:52% 30%}
+ .bio-community-photo img {height:190px}
+}
+
+
+/* 2027 budget overview — Modern Civic, responsive and text-first */
+.budget-story-title{text-decoration:none;color:var(--navy)}.budget-story-title:hover{color:var(--red)}
+.budget-hero{background:var(--navy-deep);color:white;padding:82px 0 80px}
+.budget-hero-grid{display:grid;grid-template-columns:minmax(0,1.65fr) minmax(270px,.65fr);gap:clamp(30px,5vw,78px);align-items:center}
+.budget-hero h1{color:#fff;font-size:clamp(39px,4.2vw,63px);margin:16px 0 24px}.budget-hero h1 em{color:#f0b4be;font-style:normal}
+.budget-hero p{font-size:17px;line-height:1.85;color:#d7e4f2;max-width:720px}
+.budget-hero-links{display:flex;gap:22px;align-items:center;flex-wrap:wrap;margin-top:28px}
+.budget-hero-links>a:not(.button){color:#fff;font-size:13px;font-weight:700;text-underline-offset:4px}
+.budget-hero-spotlight{background:#fff;color:var(--navy);border-top:5px solid #c13d52;padding:31px 27px;box-shadow:12px 12px 0 #33516f}
+.budget-spotlight-label{display:block;color:var(--red);font-size:11px;font-weight:800;letter-spacing:1.4px}
+.budget-hero-spotlight>strong{display:block;font:normal clamp(50px,5vw,70px)/1.1 Georgia,serif;letter-spacing:-2px;margin:13px 0;color:var(--navy)}
+.budget-hero-spotlight>span:not(.budget-spotlight-label){display:block;font-size:14px;font-weight:700;line-height:1.55}
+.budget-hero-spotlight hr{border:0;border-top:1px solid var(--line);margin:23px 0 14px}
+.budget-hero-spotlight p{color:#526477;font-size:13px;line-height:1.7;margin:0}
+.budget-source-banner{background:#fff5ef;border-bottom:1px solid #e9dcd4;padding:17px 0;color:#5b493f;font-size:13px;line-height:1.7}
+.budget-anchor-nav{background:#f5f8fb;border-bottom:1px solid var(--line)}
+.budget-anchor-inner{display:flex;gap:30px;align-items:center;overflow-x:auto;scrollbar-width:thin}
+.budget-anchor-nav a{white-space:nowrap;padding:16px 0;text-decoration:none;color:var(--navy);font-weight:700;font-size:12px}.budget-anchor-nav a:hover{color:var(--red)}
+#at-a-glance,#initiatives,#funding,#departments,#employees,#perspective,#sources{scroll-margin-top:100px}
+.budget-intro h2,.budget-initiatives-section h2,.budget-section-header h2,.budget-spending-section h2,#employees h2,.budget-perspective h2,.budget-sources-section h2{font-size:clamp(32px,3.4vw,49px);color:var(--navy);margin:12px 0 28px;max-width:830px}
+.budget-metrics{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin:31px 0 31px}
+.budget-metric{border:1px solid var(--line);padding:25px 18px;min-width:0;background:#fff}
+.budget-metric strong{display:block;color:var(--navy);font:normal clamp(31px,3.25vw,45px)/1.15 Georgia,serif;letter-spacing:-1px;margin-bottom:10px}
+.budget-metric span{font-size:12px;line-height:1.55;color:#526477;display:block}
+.budget-metric-feature{border-top:4px solid var(--red);background:#fbf3f4}.budget-metric-feature strong{color:var(--red)}
+.budget-prose{max-width:930px}.budget-prose p,.budget-section-lead{color:#44566a;font-size:16px;line-height:1.85}.budget-prose p{margin-bottom:15px}
+.budget-source{font-size:12px;color:#617285;line-height:1.65;margin:21px 0 0}
+.budget-initiatives-section{background:#f2f5f8;padding:85px 0}.budget-section-lead{max-width:900px;margin-bottom:28px}
+.budget-initiative-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:17px}
+.budget-initiative-grid article{background:white;padding:25px;border-top:3px solid var(--red);min-width:0}
+.budget-initiative-number{font-size:10px;color:var(--red);font-weight:800;letter-spacing:1.2px}
+.budget-initiative-grid h3{font:normal 32px/1.2 Georgia,serif;color:var(--navy);margin:16px 0}
+.budget-initiative-grid p{font-size:13px;color:#4e6073;line-height:1.75;margin:0}
+.budget-initiative-note{border-left:3px solid var(--red);background:#fff;padding:19px 23px;font-size:14px;line-height:1.8;color:#43546a;margin-top:20px}
+.budget-section-header{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:45px;align-items:end}.budget-section-header p{font-size:15px;color:#506175;line-height:1.8;margin-bottom:25px}
+.budget-table-wrap{max-width:100%;overflow-x:auto;border:1px solid #d8e1e8;border-radius:4px}
+.budget-table{border-collapse:collapse;width:100%;font-size:14px;line-height:1.55;min-width:540px}
+.budget-table caption{position:absolute;clip-path:inset(50%);height:1px;width:1px;overflow:hidden;white-space:nowrap}
+.budget-table thead{background:var(--navy);color:white}.budget-table th,.budget-table td{text-align:right;padding:15px 19px;border-bottom:1px solid var(--line);font-variant-numeric:tabular-nums}
+.budget-table th:first-child{text-align:left}.budget-table tbody tr:nth-child(even){background:#f7f9fb}
+.budget-table tbody th{font-weight:600;color:#253d55}.budget-table tbody th small{display:block;color:#64758a;font-weight:400;font-size:12px;line-height:1.5;max-width:520px;margin-top:3px}
+.budget-table tfoot{background:#e9eff5;color:var(--navy);font-weight:800}.budget-table tfoot th,.budget-table tfoot td{border:0}
+.budget-tax-note{background:#f0f4f8;border-left:3px solid var(--navy);padding:15px 20px;font-size:13px;line-height:1.75;color:#475a70;margin:21px 0}
+.budget-reserve-callout{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:50px;align-items:start;background:#f4f7fa;border-top:3px solid var(--red);padding:32px;margin-top:42px}
+.budget-reserve-callout h3{font:normal clamp(24px,2.5vw,33px)/1.2 Georgia,serif;color:var(--navy);margin:14px 0}
+.budget-reserve-callout p{font-size:14px;line-height:1.8;color:#465a6f}
+.budget-spending-section{background:#fafbfd;padding:88px 0}.budget-dept-table{min-width:650px}
+.budget-dept-table td:last-child{color:#4b5e72}.budget-dept-table .other-row{background:#eaf0f6!important}
+.budget-accounting-note{margin-top:27px;padding:24px 28px;border-left:4px solid var(--red);background:#eff3f7}
+.budget-accounting-note h3{color:var(--navy);font:normal 22px/1.3 Georgia,serif;margin:0 0 12px}
+.budget-accounting-note p{font-size:14px;line-height:1.8;color:#4b5e72;margin:0}
+.budget-people-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin:26px 0 29px}
+.budget-people-grid>div{background:#f0f4f8;padding:26px;min-width:0}
+.budget-people-grid strong{display:block;color:var(--navy);font:normal 39px/1.2 Georgia,serif;margin-bottom:8px}
+.budget-people-grid span{font-size:13px;color:#4c6177}
+.budget-perspective{background:var(--navy-deep);padding:85px 0;color:white}
+.budget-perspective-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:70px}
+.budget-perspective h2{color:#fff}.budget-perspective p{color:#d4e0ed;line-height:1.85;font-size:16px}
+.budget-source-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.budget-source-grid a{display:flex;flex-direction:column;gap:9px;padding:25px;border:1px solid var(--line);text-decoration:none;min-width:0}
+.budget-source-grid a:hover{border-color:var(--red);background:#f9fbfc}
+.budget-source-grid strong{color:var(--navy);font-size:16px}
+.budget-source-grid span{font-size:12px;line-height:1.6;color:#5e7185}
+@media(max-width:1000px){.budget-hero-grid{grid-template-columns:minmax(0,1fr) 270px;gap:30px}.budget-metrics{grid-template-columns:repeat(2,minmax(0,1fr))}.budget-initiative-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:740px){.budget-hero{padding:51px 0 62px}.budget-hero-grid,.budget-section-header,.budget-reserve-callout,.budget-perspective-grid{grid-template-columns:minmax(0,1fr);gap:25px}.budget-hero-spotlight{max-width:460px}.budget-hero h1{font-size:clamp(36px,9vw,52px)}.budget-hero p{font-size:15px}.budget-initiatives-section,.budget-spending-section,.budget-perspective{padding:62px 0}.budget-metrics{gap:10px}.budget-metric{padding:18px 14px}.budget-metric strong{font-size:clamp(27px,6vw,38px)}.budget-initiative-grid{gap:12px}.budget-initiative-grid article{padding:20px}.budget-source-grid{grid-template-columns:1fr}.budget-people-grid{gap:10px}.budget-people-grid>div{padding:17px}.budget-people-grid strong{font-size:29px}}
+@media(max-width:520px){.budget-initiative-grid,.budget-people-grid{grid-template-columns:1fr}.budget-table{min-width:0;font-size:13px}.budget-table:not(.budget-dept-table) th,.budget-table:not(.budget-dept-table) td{padding:13px 11px}.budget-table:not(.budget-dept-table) th:first-child{width:52%}.budget-dept-table{min-width:570px}.budget-source-banner{font-size:12px}.budget-hero-spotlight{box-shadow:7px 7px 0 #33516f}}
