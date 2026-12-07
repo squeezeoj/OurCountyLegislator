@@ -81,3 +81,54 @@
   .bio-quote footer {color:#823341!important}
   .bio-quote,.bio-side-card {break-inside:avoid}
 }
+
+/* December 2026 — Rules proposal feature and dedicated explainer */
+.rules-home-section{background:#f3f6f9;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.rules-home-intro{display:grid;grid-template-columns:minmax(0,1.8fr) minmax(230px,.65fr);gap:45px;align-items:center;margin-bottom:32px}
+.rules-home-intro h2,.reform-section-title,.reform-context-section h2,.reform-explainer h2{font-size:clamp(32px,3.5vw,50px);color:var(--navy);margin:14px 0 20px}
+.rules-home-intro p,.reform-context-section p,.reform-explainer p{font-size:16px;color:#455466;line-height:1.82;max-width:750px}
+.rules-home-status{border-left:4px solid var(--red);padding:19px 22px;background:white;display:flex;flex-direction:column;gap:8px;line-height:1.6;box-shadow:0 6px 25px #172f4810}
+.rules-home-status strong{color:var(--navy);font-size:14px}
+.rules-home-status span{color:var(--muted);font-size:13px}
+.rules-home-cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+.reform-card{background:white;padding:33px;border-top:4px solid var(--red);box-shadow:0 7px 26px #17345d09}
+.reform-number{color:var(--red);font-size:11px;letter-spacing:1.5px;font-weight:800}
+.reform-card h3,.reform-detail-card h3{font-family:Georgia,serif;color:var(--navy);font-size:clamp(23px,2.3vw,33px);line-height:1.2;margin:16px 0}
+.reform-card p,.reform-detail-card p{color:#465568;line-height:1.8;font-size:15px}
+.reform-home-footer{display:flex;align-items:center;gap:28px}
+.rules-home-footer{display:flex;flex-wrap:wrap;gap:24px;align-items:center;margin-top:29px}
+.reform-hero{background:var(--navy-deep);color:white;padding:83px 0 90px}
+.reform-hero-inner{max-width:1050px}
+.reform-hero h1{font-size:clamp(37px,4.5vw,64px);line-height:1.15;color:#fff;max-width:1040px;margin:20px 0 24px}
+.reform-hero h1 em{color:#f0a7b2;font-style:normal}
+.reform-hero p{font-size:17px;line-height:1.8;max-width:790px;color:#d9e4f0}
+.reform-hero-actions{display:flex;flex-wrap:wrap;gap:26px;align-items:center;margin-top:32px}
+.reform-hero-link{color:white;font-size:13px;font-weight:750;text-underline-offset:5px}
+.reform-notice{background:#fff5f5;border-bottom:1px solid #e8d4d9;padding:19px 0}
+.reform-notice-inner{display:flex;align-items:flex-start;gap:15px;color:#64353c;font-size:13px;line-height:1.6}
+.reform-notice strong{white-space:nowrap;color:#8e2b3a}
+.reform-section{background:#fff}
+.reform-section-title{max-width:820px;margin-bottom:35px}
+.reform-detail-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:27px;align-items:stretch}
+.reform-detail-card{border:1px solid var(--line);padding:37px;scroll-margin-top:100px;min-width:0}
+.reform-detail-card h3{font-size:clamp(27px,2.4vw,36px)}
+.rule-facts{margin:24px 0;padding:7px 20px;background:#f4f7fa;border-left:3px solid var(--red)}
+.rule-facts>div{display:grid;grid-template-columns:115px minmax(0,1fr);gap:14px;padding:13px 0;border-bottom:1px solid #dce4e9;font-size:13px;line-height:1.6}
+.rule-facts>div:last-child{border-bottom:0}
+.rule-facts strong{color:var(--navy)}
+.rule-facts span{color:#526174}
+.reform-detail-card .source-note{font-size:12px;border-top:1px solid var(--line);padding-top:16px;margin:21px 0 0;color:#647487}
+.reform-context-section{background:#eef3f7;padding:80px 0}
+.reform-context-grid{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:65px;align-items:center}
+.reform-context-illustration{background:white;border:1px solid #d5dee7;border-radius:4px;padding:26px;box-shadow:12px 12px 0 #dce5ee;min-width:0}
+.sample-table-head{font-weight:800;color:var(--navy);font-size:12px;letter-spacing:1px;padding-bottom:16px;border-bottom:2px solid var(--navy)}
+.sample-table-row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;padding:15px 0;border-bottom:1px solid #e1e7ec;color:#66778a;font-size:12px}
+.sample-table-row:nth-child(2){font-weight:750;color:var(--navy)}
+.reform-context-illustration small{display:block;color:#69798b;margin-top:15px;line-height:1.5}
+.reform-explainer-grid{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,.65fr);gap:60px}
+.reform-document{background:#f5f7f9;border-top:4px solid var(--red);padding:32px;align-self:start}
+.reform-document h3{font-family:Georgia,serif;color:var(--navy);font-size:25px;margin:15px 0}
+.reform-document .button{margin-top:12px;gap:12px}
+.document-caption{display:block;font-size:12px;color:#627184;margin-top:16px}
+@media(max-width:900px){.rules-home-intro,.reform-context-grid,.reform-explainer-grid{grid-template-columns:1fr;gap:25px}.rules-home-status{max-width:none}.reform-detail-grid{gap:16px}.reform-detail-card{padding:24px}.rule-facts>div{grid-template-columns:90px minmax(0,1fr)}.primary-navigation{z-index:20}}
+@media(max-width:650px){.rules-home-cards,.reform-detail-grid{grid-template-columns:1fr}.rules-home-intro h2,.reform-section-title,.reform-context-section h2,.reform-explainer h2{font-size:34px}.reform-hero{padding:55px 0 62px}.reform-hero h1{font-size:38px}.reform-hero p{font-size:15px}.reform-detail-card{padding:24px 20px}.reform-card{padding:27px 23px}.rule-facts{padding:4px 12px}.rule-facts>div{grid-template-columns:1fr;gap:2px}.reform-notice-inner{display:block}.reform-notice strong{display:block}.reform-context-section{padding:62px 0}.reform-context-illustration{box-shadow:6px 6px 0 #dce5ee}.reform-document{padding:24px}.reform-hero-actions,.rules-home-footer{align-items:stretch;flex-direction:column}.reform-hero-actions .button,.rules-home-footer .button{justify-content:center}}
