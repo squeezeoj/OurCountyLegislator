@@ -195,3 +195,70 @@
     .about-photo { height: 330px; }
     .about-image { object-position: center 30%; }
 }
+
+
+/* Homepage photo proportions — December 2026
+   Explicit column limits prevent images from taking over the layout.
+   Both photo boxes clip their images, and neither photo controls grid width. */
+@media (min-width: 901px) {
+    .hero-grid {
+        grid-template-columns: minmax(0, 1fr) minmax(0, 445px);
+        gap: clamp(32px, 4vw, 58px);
+    }
+    .hero-photo {
+        width: 100%;
+        max-width: 445px;
+        height: 325px;
+        justify-self: end;
+    }
+    .about-grid {
+        grid-template-columns: minmax(0, 395px) minmax(0, 1fr);
+        gap: clamp(36px, 5vw, 76px);
+    }
+    .about-photo {
+        width: 100%;
+        max-width: 395px;
+        height: 315px;
+        justify-self: start;
+    }
+}
+
+/* Keep the pictures and text in a single, readable column on tablets/phones. */
+@media (max-width: 900px) {
+    .hero-grid, .about-grid {
+        grid-template-columns: minmax(0, 1fr);
+    }
+    .hero-photo {
+        width: min(100%, 520px);
+        height: 315px;
+        justify-self: center;
+    }
+    .about-photo {
+        width: min(100%, 470px);
+        height: 335px;
+        justify-self: center;
+    }
+}
+
+@media (max-width: 650px) {
+    .hero-photo { height: 250px; }
+    .about-photo { height: 290px; }
+}
+
+/* Images may crop, but never distort or expand their containers. */
+.hero-photo, .about-photo {
+    min-width: 0;
+    max-width: 100%;
+    overflow: hidden;
+}
+.hero-photo .hero-image, .about-photo .about-image {
+    display: block;
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    max-width: 100%;
+    object-fit: cover;
+}
+.hero-photo .hero-image { object-position: center 52%; }
+.about-photo .about-image { object-position: center 37%; }
