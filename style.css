@@ -9,6 +9,34 @@
 @media(max-width:650px){.container{width:min(var(--max),calc(100% - 36px))}.brand-name{font-size:23px}.brand-label{font-size:9px}.hero-grid{grid-template-columns:1fr;padding-block:48px;gap:34px}.hero-photo{height:310px;box-shadow:10px 10px 0 #e0e7ec}.hero-copy{padding:0}.hero-copy>p{font-size:15px}.quick-intro-grid,.updates-grid,.projects-grid,.about-grid{grid-template-columns:1fr}.quick-intro-grid>div{padding:18px 0}.quick-intro-grid>div+div{border-left:0;border-top:1px solid #436082;padding-left:0}.section{padding:64px 0}.section-heading{display:block}.section-note{display:block;margin-top:10px}.heading-description{margin-top:16px}.story-art{min-height:215px}.story-art>span:first-child{font-size:27px}.story-body{padding:25px}.small-story{grid-template-columns:36px 1fr}.statement{padding:60px 0}.project-visual{height:150px}.about-section{padding:65px 0}.about-photo{height:310px}.contact-inner,.footer-inner{flex-direction:column;align-items:flex-start}.contact-inner .button{align-self:flex-start}.footer-inner>div:last-child{flex-wrap:wrap}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 
+
+.hero-photo {
+    position: relative;
+    overflow: hidden;
+}
+
+.hero-image {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 65%;
+}
+
+.about-photo {
+    position: relative;
+    overflow: hidden;
+}
+
+.about-image {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+
+
 /* About page — uses the shared Modern Civic visual language */
 .bio-hero{background:linear-gradient(115deg,#f9fafb,#edf2f5)}
 .bio-hero-grid{display:grid;grid-template-columns:1.12fr .88fr;gap:65px;align-items:center;padding-block:70px}
